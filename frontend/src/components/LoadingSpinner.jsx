@@ -1,0 +1,9 @@
+function LoadingSpinner() {
+  return (
+    <div className="flex items-center justify-center py-6">
+      <div className="h-10 w-10 animate-spin rounded-full border-4 border-slate-700 border-t-sky-400"></div>
+    </div>
+  );
+}
+
+export default LoadingSpinner;
